@@ -9,4 +9,4 @@ class Solution:
         return largest
     
 s = Solution()
-print(s.largestElement([4, 3,5,6,34,6]))
+print(s.largestElement([ 3,5,6,34,6]))
